@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NIT Kurukshetra Fest 2026</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background-color: #002147;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 15px;
+            color: #aac8ff;
+        }
+
+        nav {
+            background-color: #004080;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .event-info {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            border-left: 4px solid #004080;
+        }
+
+        .highlight {
+            color: #004080;
+            font-weight: bold;
+        }
+
+        .register-box {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            max-width: 400px;
+            margin: auto;
+        }
+
+        .register-box h2 {
+            color: #002147;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #002147;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #004080;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #002147;
+            color: white;
+            padding: 12px;
+            margin-top: 20px;
+        }
+
+        ul li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>NIT Kurukshetra Fest 2026</h1>
+    <p>Experience Innovation • Culture • Technology</p>
+</header>
+
+<nav>
+    <a href="H10.html">Home</a>
+    <a href="#">Events</a>
+    <a href="#">Schedule</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="event-info">
+        <h2>About the Fest</h2>
+        <p>
+            NIT Kurukshetra proudly presents its annual fest <span class="highlight">"TechSpardha &amp; Confluence 2026"</span>.
+            Join us for exciting competitions, cultural performances, workshops, and technical events.
+        </p>
+
+        <p><span class="highlight">📅 Date:</span> 15 – 17 March 2026</p>
+        <p><span class="highlight">📍 Venue:</span> NIT Kurukshetra Campus</p>
+        <p><span class="highlight">🎯 Highlights:</span></p>
+        <ul>
+            <li>Coding Hackathon</li>
+            <li>Robotics Competition</li>
+            <li>Battle of Bands</li>
+            <li>Dance &amp; Fashion Show</li>
+            <li>Guest Speakers &amp; Workshops</li>
+            <li>Quiz Championship</li>
+        </ul>
+    </div>
+
+    <div class="register-box">
+        <h2>Register Now</h2>
+        <form onsubmit="submitRegistration(event)">
+            <input type="text" id="regName" placeholder="Full Name" required>
+            <input type="email" id="regEmail" placeholder="Email ID" required>
+            <input type="text" id="regCollege" placeholder="College / Branch" required>
+
+            <select id="regEvent" required>
+                <option value="">Select Event</option>
+                <option>Coding Hackathon</option>
+                <option>Robotics</option>
+                <option>Dance Competition</option>
+                <option>Battle of Bands</option>
+                <option>Fashion Show</option>
+                <option>Quiz Championship</option>
+            </select>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 NIT Kurukshetra Fest | <a href="H10.html" style="color:#aac8ff;">Back to Hostel Home</a></p>
+</footer>
+
+<script>
+function submitRegistration(e) {
+    e.preventDefault();
+    let name = document.getElementById("regName").value;
+    alert("Registration successful! Thank you, " + name + ". You will receive a confirmation email shortly.");
+}
+</script>
+
+</body>
+</html>
